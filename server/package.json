@@ -1,0 +1,13 @@
+{
+  "name": "krd-reborn-server",
+  "version": "1.0.0",
+  "description": "Servidor mock local para KartRider Drift Revival - simula los endpoints de Nexon",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "gen-certs": "node gen-certs.js"
+  },
+  "dependencies": {
+    "selfsigned": "^2.4.1"
+  }
+}

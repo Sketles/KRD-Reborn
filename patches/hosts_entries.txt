@@ -1,0 +1,27 @@
+# Entradas para agregar al archivo hosts de Windows
+# Ubicación: C:\Windows\System32\drivers\etc\hosts
+# (Se necesita abrir como Administrador para editarlo)
+#
+# Esto redirige todos los dominios de Nexon a tu máquina local (127.0.0.1)
+# para que el juego hable con nuestro servidor mock en vez de buscar
+# los servidores muertos de Nexon.
+
+# === Autenticación y API (críticos) ===
+127.0.0.1 sso.nexon.com
+127.0.0.1 api.nexon.com
+127.0.0.1 public.api.nexon.com
+127.0.0.1 platform.nexon.com
+127.0.0.1 api.cem.nexon.com
+
+# === Logging y Telemetría ===
+127.0.0.1 livelog.nexon.com
+127.0.0.1 config.livelog.nexon.com
+127.0.0.1 jp.livelog.nexon.com
+
+# === Game Manager y otros servicios ===
+127.0.0.1 ngm.nexon.net
+127.0.0.1 ngm.nexoneu.com
+127.0.0.1 note.nexon.com
+127.0.0.1 pfrpt.nexon.com
+127.0.0.1 platform.nexon.co.jp
+127.0.0.1 stage-api.cem.nexon.com

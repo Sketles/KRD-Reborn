@@ -1,0 +1,19 @@
+# Dependencias
+node_modules/
+
+# Logs y Capturas de Red (¡CONTIENEN TOKENS SENSIBLES!)
+Fiddler-logs/
+*.saz
+server/server.log
+
+# Binarios pesados
+*.exe
+*.dll
+
+# Variables de entorno
+.env
+
+# Archivos de sistema y temporales
+.DS_Store
+Thumbs.db
+/tmp/

@@ -1,0 +1,4 @@
+con estas pass puedo desencriptar modelos pistas assets del juego para exportar luego los modelos nose si te sirva de algo ocupo la global ya que soy de chile
+
+KartRider: Drift (global)   0x81D17527F7B00BB2FE1E61CBCBA5D340FAD33885C375958F07AF4C64B01B39E4
+KartRider: Drift (kr/tw)    0x684406C198CF401B4917192F62739C8D2D427672634585234AA116A5C83DE91A
